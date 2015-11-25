@@ -1,6 +1,7 @@
 Tested on Raspbian Jessie (4.1) on Oct 13, 2015 with a B+.
 
-```apt-get update
+```sh
+apt-get update
 apt-get install cmake liblockdev1-dev libudev-dev libxrandr-dev python-dev swig
 cd
 git clone https://github.com/Pulse-Eight/platform.git
